@@ -47,25 +47,37 @@
 <body class="bg-emerald-50/40 text-slate-800 antialiased min-h-screen flex flex-col">
 
   <!-- ==================== HEADER UTAMA ==================== -->
-  <header class="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-800 text-white shadow-lg border-b-4 border-amber-400 no-print">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-      <div class="space-y-1.5">
-        <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 border border-amber-300/40 px-3 py-1 text-xs font-semibold text-amber-200">
-          Program Kelestarian Masjid Negeri Perak
-        </span>
-        <h1 class="text-lg sm:text-xl md:text-2xl font-extrabold leading-snug tracking-tight">
-          LAPORAN BULANAN PELAKSANAAN PROGRAM KITAR SEMULA MASJID PERINGKAT NEGERI PERAK
-        </h1>
+  <!-- Header dengan Logo Jata Negeri Perak -->
+  <header class="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-800 text-white shadow-lg no-print">
+    <div class="max-w-4xl mx-auto px-4 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      
+      <!-- Bahagian Kiri: Logo Jata + Teks -->
+      <div class="flex items-center gap-4">
+        <img 
+          src="Jata Perak.jpg" 
+          alt="Jata Negeri Perak" 
+          class="w-16 h-16 sm:w-20 sm:h-20 object-contain shrink-0 rounded-xl bg-black/20 p-1.5 border border-amber-300/30 shadow-sm"
+        />
+        <div>
+          <p class="text-[11px] sm:text-xs font-bold tracking-wider text-amber-300 uppercase leading-snug mb-1.5">
+            BAHAGIAN PENGURUSAN MASJID<br />
+            JABATAN AGAMA ISLAM PERAK
+          </p>
+          <h1 class="text-lg sm:text-xl md:text-2xl font-extrabold leading-tight tracking-tight">
+            LAPORAN BULANAN PELAKSANAAN PROGRAM KITAR SEMULA MASJID PERINGKAT NEGERI PERAK
+          </h1>
+        </div>
       </div>
 
-      <!-- Butang Tetapan Google Sheet (Dilindungi Kunci Admin) -->
+      <!-- Bahagian Kanan: Butang Tetapan Google Sheet -->
       <button id="btnOpenSettings" type="button"
-        class="self-start sm:self-center inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-amber-300/40 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white shadow-sm transition whitespace-nowrap cursor-pointer">
-        <svg class="w-4 h-4 text-amber-300 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+        class="self-start sm:self-center inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 px-4 py-2.5 text-sm font-semibold transition whitespace-nowrap shrink-0">
+        <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
         </svg>
-        <span>Tetapan Google Sheet</span>
+        Tetapan Google Sheet
       </button>
+
     </div>
   </header>
 
