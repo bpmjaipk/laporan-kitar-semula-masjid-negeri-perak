@@ -712,7 +712,7 @@
       btn.disabled = true;
       submitText.textContent = "Menghantar...";
 
-      const sheetUrl = localStorage.getItem(LS_URL_KEY) || "";
+      const sheetUrl = localStorage.getItem(LS_URL_KEY) || DEFAULT_SHEET_URL;const sheetUrl = localStorage.getItem(LS_URL_KEY) || DEFAULT_SHEET_URL;
       let modeText = "Disimpan secara simulasi tempatan (URL Google Sheet belum ditetapkan).";
 
       if (sheetUrl) {
