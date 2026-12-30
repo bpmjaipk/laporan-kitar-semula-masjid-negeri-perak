@@ -465,6 +465,7 @@
     };
 
     const LS_URL_KEY = "ks_masjid_perak_gsheet_url";
+    const DEFAULT_SHEET_URL = "https://script.google.com/macros/s/AKfycbzD_App718m3l98hk-grEBO7UByjLeC_Ni2iuY-ATm6m7A5SrETbQT3Wo1nXQeXk9OC9w/exec";
     const LS_PASS_KEY = "ks_masjid_perak_admin_pass";
 
     // Fungsi notifikasi toast (menggantikan alert())
@@ -531,7 +532,7 @@
 
     // Kemas kini status banner sambungan Google Sheet
     function refreshConnectionBanner() {
-      const url = localStorage.getItem(LS_URL_KEY) || "";
+      const url = localStorage.getItem(LS_URL_KEY) || DEFAULT_SHEET_URL;;
       const banner = document.getElementById("connectionBanner");
       const dot = document.getElementById("statusDot");
       const text = document.getElementById("statusText");
@@ -624,7 +625,7 @@
       const savedPass = localStorage.getItem(LS_PASS_KEY) || "admin123";
       if (adminPassInput.value === savedPass) {
         adminLoginModal.classList.add("hidden");
-        document.getElementById("sheetUrlInput").value = localStorage.getItem(LS_URL_KEY) || "";
+        document.getElementById("sheetUrlInput").value = localStorage.getItem(LS_URL_KEY) || DEFAULT_SHEET_URL;
         document.getElementById("newAdminPassInput").value = "";
         settingsModal.classList.remove("hidden");
       } else {
